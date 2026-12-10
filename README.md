@@ -5,6 +5,8 @@ This project demonstrates the deployment and management of a highly available we
 
 The project focuses on AWS infrastructure, networking, security, server management, load balancing, monitoring and automation.
 
+[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/rudresh-beep-logic/aws-multi-service-devops-project?utm_source=readme&utm_medium=badge)
+
 ## Technologies Used
 
 - AWS Cloud
@@ -96,5 +98,5 @@ DevOps and Cloud Computing Learner
 
 In Progress
 [![Architecture diagram of rudresh-beep-logic/aws-multi-service-devops-project](https://gitdiagram.com/rudresh-beep-logic/aws-multi-service-devops-project/diagram.png)](https://gitdiagram.com/rudresh-beep-logic/aws-multi-service-devops-project?utm_source=readme&utm_medium=picture)
-[![Architecture diagram](https://gitdiagram.com/diagram-badge.svg)](https://gitdiagram.com/rudresh-beep-logic/aws-multi-service-devops-project?utm_source=readme&utm_medium=badge)
+
 
